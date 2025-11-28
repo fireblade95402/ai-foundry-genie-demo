@@ -1,0 +1,10 @@
+Flask==3.0.0
+flask-cors==4.0.0
+python-dotenv==1.0.0
+requests==2.31.0
+Werkzeug==3.0.1
+azure-ai-projects==1.0.0
+azure-ai-agents==1.0.0
+azure-identity==1.19.0
+databricks-ai-bridge==0.1.0
+databricks-sdk==0.40.0

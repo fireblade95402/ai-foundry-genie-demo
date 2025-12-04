@@ -1,5 +1,8 @@
 python-dotenv
 azure-ai-projects~=2.0.0b1
 azure-identity~=1.20.0
+agent-framework>=1.0.0b251101
+agent-framework-azure-ai>=1.0.0b251101
+pydantic>=2.0.0
 ansible-core~=2.17.0
 openai~=2.0.1
